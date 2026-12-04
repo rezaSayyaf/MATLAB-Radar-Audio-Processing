@@ -1,0 +1,11 @@
+fc = 5;
+fs = 100;
+t_start = 0;
+t_end = 1;
+ts = 1 / fs;
+t = t_start : ts : t_end - ts;
+x = cos(2 * pi * fc * t);
+figure;
+plot(t, x);
+xlabel('Time (sec)');
+ylabel('Amplitude');
